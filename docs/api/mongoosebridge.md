@@ -1,9 +1,8 @@
 <a name="MongooseBridge"></a>
 
-## MongooseBridge ⇐ [<code>Bridge</code>](#Bridge)
+## MongooseBridge ⇐ <code>Bridge\*</code>
 **Kind**: global class  
-**Extends**: [<code>Bridge</code>](#Bridge)  
-**Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
+**Extends**: <code>Bridge\*</code>  
 <a name="new_MongooseBridge_new"></a>
 
 ### new MongooseBridge()

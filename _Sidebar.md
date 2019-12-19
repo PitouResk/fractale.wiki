@@ -5,26 +5,24 @@
 
 ## API Documentation
 
-* [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
-* [Property](https://github.com/JochLAin/fractale/wiki/property)
-* [Factory](https://github.com/JochLAin/fractale/wiki/factory)
-* [IndexedDBProvider](https://github.com/JochLAin/fractale/wiki/indexeddbprovider)
-* [Provider](https://github.com/JochLAin/fractale/wiki/provider)
-* [SessionProvider](https://github.com/JochLAin/fractale/wiki/sessionprovider)
-* [InternalProvider](https://github.com/JochLAin/fractale/wiki/internalprovider)
-* [LocalProvider](https://github.com/JochLAin/fractale/wiki/localprovider)
-* [CookieProvider](https://github.com/JochLAin/fractale/wiki/cookieprovider)
-* [Table](https://github.com/JochLAin/fractale/wiki/table)
 * [Model](https://github.com/JochLAin/fractale/wiki/model)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
 * [EventListener](https://github.com/JochLAin/fractale/wiki/eventlistener)
 * [MongooseBridge](https://github.com/JochLAin/fractale/wiki/mongoosebridge)
 * [PropTypesBridge](https://github.com/JochLAin/fractale/wiki/proptypesbridge)
 * [Bridge](https://github.com/JochLAin/fractale/wiki/bridge)
 * [SchemaError](https://github.com/JochLAin/fractale/wiki/schemaerror)
 * [Schema](https://github.com/JochLAin/fractale/wiki/schema)
-* [PropertyType](https://github.com/JochLAin/fractale/wiki/propertytype)
-* [ArrayPropertyType](https://github.com/JochLAin/fractale/wiki/arraypropertytype)
-* [Memory](https://github.com/JochLAin/fractale/wiki/memory)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [Factory](https://github.com/JochLAin/fractale/wiki/factory)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
+* [exports](https://github.com/JochLAin/fractale/wiki/exports)
 
 ## Examples
 

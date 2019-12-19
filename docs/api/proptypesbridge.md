@@ -1,9 +1,8 @@
 <a name="PropTypesBridge"></a>
 
-## PropTypesBridge ⇐ [<code>Bridge</code>](#Bridge)
+## PropTypesBridge ⇐ <code>Bridge\*</code>
 **Kind**: global class  
-**Extends**: [<code>Bridge</code>](#Bridge)  
-**Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
+**Extends**: <code>Bridge\*</code>  
 <a name="new_PropTypesBridge_new"></a>
 
 ### new PropTypesBridge()

@@ -5,24 +5,26 @@
 
 ## API Documentation
 
+* [Fractale](api/fractale)
+* [Property](api/property)
+* [Factory](api/factory)
+* [IndexedDBProvider](api/indexeddbprovider)
+* [Provider](api/provider)
+* [SessionProvider](api/sessionprovider)
+* [InternalProvider](api/internalprovider)
+* [LocalProvider](api/localprovider)
+* [CookieProvider](api/cookieprovider)
+* [Table](api/table)
 * [Model](api/model)
-* [exports](api/exports)
 * [EventListener](api/eventlistener)
 * [MongooseBridge](api/mongoosebridge)
 * [PropTypesBridge](api/proptypesbridge)
 * [Bridge](api/bridge)
 * [SchemaError](api/schemaerror)
 * [Schema](api/schema)
-* [exports](api/exports)
-* [Factory](api/factory)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
-* [exports](api/exports)
+* [PropertyType](api/propertytype)
+* [ArrayPropertyType](api/arraypropertytype)
+* [Memory](api/memory)
 
 
 ## Examples

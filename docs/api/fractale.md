@@ -20,7 +20,6 @@ Module endpoint
     * [.getModel()](#module_Fractale.getModel)
     * [.from()](#module_Fractale.from)
     * [.validate()](#module_Fractale.validate)
-    * [.with(type, options)](#module_Fractale.with)
     * [.stringify()](#module_Fractale.stringify)
 
 <a name="module_Fractale.Color"></a>
@@ -144,18 +143,6 @@ Proxy to Factory validate method
 
 **Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
 **See**: Factory  
-<a name="module_Fractale.with"></a>
-
-### Fractale.with(type, options)
-Helper to create type with options
-
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| type | <code>undefined</code> \| <code>Boolean</code> \| <code>Number</code> \| <code>String</code> \| <code>Date</code> \| [<code>Model</code>](#Model) \| <code>Array</code> \| <code>Object</code> | Property type |
-| options | <code>Object</code> | Options pass to type |
-
 <a name="module_Fractale.stringify"></a>
 
 ### Fractale.stringify()

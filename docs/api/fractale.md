@@ -43,7 +43,7 @@ Keyword used for self-referenced model
 
 | Param | Type |
 | --- | --- |
-| SELF | <code>string</code> | 
+| SELF | <code>String</code> | 
 
 <a name="module_Fractale.factory"></a>
 
@@ -88,7 +88,7 @@ Memory that register model instances
 
 | Param | Type |
 | --- | --- |
-| memory | <code>Memory</code> | 
+| memory | [<code>Memory</code>](#Memory) | 
 
 <a name="module_Fractale.create"></a>
 

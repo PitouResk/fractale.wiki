@@ -5,24 +5,24 @@
 
 ## API Documentation
 
-* [Fractale](api/fractale)
-* [Model](api/model)
-* [Factory](api/factory)
-* [EventListener](api/eventlistener)
-* [Schema](api/schema)
-* [PropertyType](api/propertytype)
-* [PropertyTypeCompound](api/propertytypecompound)
-* [Property](api/property)
+* [Fractale](api/fractale.md)
+* [Model](api/model.md)
+* [Factory](api/factory.md)
+* [EventListener](api/eventlistener.md)
+* [Schema](api/schema.md)
+* [PropertyType](api/propertytype.md)
+* [PropertyTypeCompound](api/propertytypecompound.md)
+* [Property](api/property.md)
 
 
 ## Examples
 
-* [Simple model](examples/simple)
-* [Inception model](examples/inception)
-* [Metadata model](examples/metadata)
-* [Collection model](examples/collection)
-* [Self-reference model](examples/reference)
-* [Inheritance model](examples/inheritance)
-* [Form usage](examples/form)
-* [RegExp key model](examples/regexp)
-* [Global options](examples/global_options)
+* [Simple model](examples/simple.md)
+* [Inception model](examples/inception.md)
+* [Metadata model](examples/metadata.md)
+* [Collection model](examples/collection.md)
+* [Self-reference model](examples/reference.md)
+* [Inheritance model](examples/inheritance.md)
+* [Form usage](examples/form.md)
+* [RegExp key model](examples/regexp.md)
+* [Global options](examples/global_options.md)

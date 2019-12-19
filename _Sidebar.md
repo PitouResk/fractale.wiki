@@ -1,7 +1,7 @@
 # Summary
 
-* [Introduction](/)
-* [Philosophy](/philosophy)
+* [Introduction]()
+* [Philosophy](philosophy)
 
 ## API Documentation
 

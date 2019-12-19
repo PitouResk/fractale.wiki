@@ -1,27 +1,27 @@
 # Summary
 
 * [Introduction](https://github.com/JochLAin/fractale/wiki/)
-* [Philosophy](https://github.com/JochLAin/fractale/wiki/y)
+* [Philosophy](https://github.com/JochLAin/fractale/wiki/philosophy)
 
 ## API Documentation
 
-* [Fractale](https://github.com/JochLAin/fractale/wiki/)
-* [Model](https://github.com/JochLAin/fractale/wiki/)
-* [Factory](https://github.com/JochLAin/fractale/wiki/)
-* [EventListener](https://github.com/JochLAin/fractale/wiki/)
-* [Schema](https://github.com/JochLAin/fractale/wiki/)
-* [PropertyType](https://github.com/JochLAin/fractale/wiki/)
-* [PropertyTypeCompound](https://github.com/JochLAin/fractale/wiki/)
-* [Property](https://github.com/JochLAin/fractale/wiki/)
+* [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
+* [Model](https://github.com/JochLAin/fractale/wiki/model)
+* [Factory](https://github.com/JochLAin/fractale/wiki/factory)
+* [EventListener](https://github.com/JochLAin/fractale/wiki/eventlistener)
+* [Schema](https://github.com/JochLAin/fractale/wiki/schema)
+* [PropertyType](https://github.com/JochLAin/fractale/wiki/propertytype)
+* [PropertyTypeCompound](https://github.com/JochLAin/fractale/wiki/propertytypecompound)
+* [Property](https://github.com/JochLAin/fractale/wiki/property)
 
 ## Examples
 
-* [Simple model](https://github.com/JochLAin/fractale/wiki/)
-* [Inception model](https://github.com/JochLAin/fractale/wiki/)
-* [Metadata model](https://github.com/JochLAin/fractale/wiki/)
-* [Collection model](https://github.com/JochLAin/fractale/wiki/)
-* [Self-reference model](https://github.com/JochLAin/fractale/wiki/)
-* [Inheritance model](https://github.com/JochLAin/fractale/wiki/)
-* [Form usage](https://github.com/JochLAin/fractale/wiki/)
-* [RegExp key model](https://github.com/JochLAin/fractale/wiki/)
-* [Global options](https://github.com/JochLAin/fractale/wiki/)
+* [Simple model](https://github.com/JochLAin/fractale/wiki/simple)
+* [Inception model](https://github.com/JochLAin/fractale/wiki/inception)
+* [Metadata model](https://github.com/JochLAin/fractale/wiki/metadata)
+* [Collection model](https://github.com/JochLAin/fractale/wiki/collection)
+* [Self-reference model](https://github.com/JochLAin/fractale/wiki/reference)
+* [Inheritance model](https://github.com/JochLAin/fractale/wiki/inheritance)
+* [Form usage](https://github.com/JochLAin/fractale/wiki/form)
+* [RegExp key model](https://github.com/JochLAin/fractale/wiki/regexp)
+* [Global options](https://github.com/JochLAin/fractale/wiki/global_options)

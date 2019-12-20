@@ -6,7 +6,7 @@
 ## API Documentation
 
 * [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
-* [PropTypesBridge](https://github.com/JochLAin/fractale/wiki/proptypesbridge)
+* [Factory](https://github.com/JochLAin/fractale/wiki/factory)
 * [Library](https://github.com/JochLAin/fractale/wiki/library)
 * [SchemaError](https://github.com/JochLAin/fractale/wiki/schemaerror)
 * [Schema](https://github.com/JochLAin/fractale/wiki/schema)
@@ -14,7 +14,7 @@
 * [PropertyType](https://github.com/JochLAin/fractale/wiki/propertytype)
 * [ArrayPropertyType](https://github.com/JochLAin/fractale/wiki/arraypropertytype)
 * [Memory](https://github.com/JochLAin/fractale/wiki/memory)
-* [Factory](https://github.com/JochLAin/fractale/wiki/factory)
+* [Table](https://github.com/JochLAin/fractale/wiki/table)
 * [Provider](https://github.com/JochLAin/fractale/wiki/provider)
 * [InternalProvider](https://github.com/JochLAin/fractale/wiki/internalprovider)
 * [LocalProvider](https://github.com/JochLAin/fractale/wiki/localprovider)
@@ -23,7 +23,7 @@
 * [IndexedDBProvider](https://github.com/JochLAin/fractale/wiki/indexeddbprovider)
 * [Bridge](https://github.com/JochLAin/fractale/wiki/bridge)
 * [MongooseBridge](https://github.com/JochLAin/fractale/wiki/mongoosebridge)
-* [Table](https://github.com/JochLAin/fractale/wiki/table)
+* [PropTypesBridge](https://github.com/JochLAin/fractale/wiki/proptypesbridge)
 
 ## Examples
 

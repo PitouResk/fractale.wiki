@@ -6,7 +6,7 @@
 ## API Documentation
 
 * [Fractale](api/fractale)
-* [PropTypesBridge](api/proptypesbridge)
+* [Factory](api/factory)
 * [Library](api/library)
 * [SchemaError](api/schemaerror)
 * [Schema](api/schema)
@@ -14,7 +14,7 @@
 * [PropertyType](api/propertytype)
 * [ArrayPropertyType](api/arraypropertytype)
 * [Memory](api/memory)
-* [Factory](api/factory)
+* [Table](api/table)
 * [Provider](api/provider)
 * [InternalProvider](api/internalprovider)
 * [LocalProvider](api/localprovider)
@@ -23,7 +23,7 @@
 * [IndexedDBProvider](api/indexeddbprovider)
 * [Bridge](api/bridge)
 * [MongooseBridge](api/mongoosebridge)
-* [Table](api/table)
+* [PropTypesBridge](api/proptypesbridge)
 
 
 ## Examples

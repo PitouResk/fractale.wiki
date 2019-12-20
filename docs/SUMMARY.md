@@ -8,14 +8,15 @@
 * [Fractale](api/fractale)
 * [Property](api/property)
 * [Factory](api/factory)
+* [Library](api/library)
 * [IndexedDBProvider](api/indexeddbprovider)
 * [Provider](api/provider)
 * [SessionProvider](api/sessionprovider)
 * [InternalProvider](api/internalprovider)
 * [LocalProvider](api/localprovider)
 * [CookieProvider](api/cookieprovider)
-* [Table](api/table)
 * [Model](api/model)
+* [Memory](api/memory)
 * [EventListener](api/eventlistener)
 * [MongooseBridge](api/mongoosebridge)
 * [PropTypesBridge](api/proptypesbridge)
@@ -24,7 +25,7 @@
 * [Schema](api/schema)
 * [PropertyType](api/propertytype)
 * [ArrayPropertyType](api/arraypropertytype)
-* [Memory](api/memory)
+* [Table](api/table)
 
 
 ## Examples

@@ -37,9 +37,9 @@ resolve(child);
 
 ```json
 {
-    "uuid": "07481521-6149-4508-a092-9551cd5ae466",
+    "uuid": "0dc875c6-9a29-4f48-9b54-bc1e6d02044d",
     "parent": {
-        "uuid": "eb1adad4-d7a7-4e4d-8454-ce5e86a0f951",
+        "uuid": "8a39c8f8-c755-4145-9297-7e8ba2885ea5",
         "value": "foo"
     },
     "value": "bar"

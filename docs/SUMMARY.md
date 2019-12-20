@@ -6,14 +6,14 @@
 ## API Documentation
 
 * [Fractale](api/fractale)
+* [SchemaError](api/schemaerror)
+* [ValidatorError](api/validatorerror)
+* [IncorrectValidatorTypeError](api/incorrectvalidatortypeerror)
+* [IncorrectTypeError](api/incorrecttypeerror)
 * [Factory](api/factory)
 * [Library](api/library)
-* [SchemaError](api/schemaerror)
 * [Schema](api/schema)
 * [Property](api/property)
-* [IncorrectTypeError](api/incorrecttypeerror)
-* [IncorrectValidatorTypeError](api/incorrectvalidatortypeerror)
-* [ValidatorError](api/validatorerror)
 * [PropertyType](api/propertytype)
 * [ArrayPropertyType](api/arraypropertytype)
 * [Memory](api/memory)

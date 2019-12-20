@@ -6,14 +6,14 @@
 ## API Documentation
 
 * [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
+* [SchemaError](https://github.com/JochLAin/fractale/wiki/schemaerror)
+* [ValidatorError](https://github.com/JochLAin/fractale/wiki/validatorerror)
+* [IncorrectValidatorTypeError](https://github.com/JochLAin/fractale/wiki/incorrectvalidatortypeerror)
+* [IncorrectTypeError](https://github.com/JochLAin/fractale/wiki/incorrecttypeerror)
 * [Factory](https://github.com/JochLAin/fractale/wiki/factory)
 * [Library](https://github.com/JochLAin/fractale/wiki/library)
-* [SchemaError](https://github.com/JochLAin/fractale/wiki/schemaerror)
 * [Schema](https://github.com/JochLAin/fractale/wiki/schema)
 * [Property](https://github.com/JochLAin/fractale/wiki/property)
-* [IncorrectTypeError](https://github.com/JochLAin/fractale/wiki/incorrecttypeerror)
-* [IncorrectValidatorTypeError](https://github.com/JochLAin/fractale/wiki/incorrectvalidatortypeerror)
-* [ValidatorError](https://github.com/JochLAin/fractale/wiki/validatorerror)
 * [PropertyType](https://github.com/JochLAin/fractale/wiki/propertytype)
 * [ArrayPropertyType](https://github.com/JochLAin/fractale/wiki/arraypropertytype)
 * [Memory](https://github.com/JochLAin/fractale/wiki/memory)

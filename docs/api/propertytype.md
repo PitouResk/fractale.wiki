@@ -7,7 +7,7 @@ Define property on an instance of Model
 
 | Param | Type |
 | --- | --- |
-| schema | [Schema](#markdown-header-new-schemamodel-props) | 
+| schema | Schema | 
 | key | String | 
 | generator | * | 
 | input | * | 

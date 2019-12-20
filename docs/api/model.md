@@ -1,16 +1,12 @@
-<a name="Model"></a>
-
-## Model ⇐ [<code>EventListener</code>](#EventListener)
+## Model ⇐ EventListener
 **Kind**: global class  
-**Extends**: [<code>EventListener</code>](#EventListener)  
+**Extends**: EventListener  
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
-<a name="new_Model_new"></a>
-
 ### new Model(props)
 Default base model class
 
 
 | Param | Type | Description |
 | --- | --- | --- |
-| props | <code>Object</code> | Properties pass to instance |
+| props | Object | Properties pass to instance |
 

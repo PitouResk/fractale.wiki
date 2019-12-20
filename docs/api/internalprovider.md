@@ -1,10 +1,6 @@
-<a name="InternalProvider"></a>
-
-## InternalProvider ⇐ [<code>Provider</code>](#Provider)
+## InternalProvider ⇐ Provider
 **Kind**: global class  
-**Extends**: [<code>Provider</code>](#Provider)  
-<a name="new_InternalProvider_new"></a>
-
+**Extends**: Provider  
 ### new InternalProvider()
 Provider that save entities into a Map
 

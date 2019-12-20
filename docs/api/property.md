@@ -1,31 +1,25 @@
-<a name="Property"></a>
-
 ## Property
 **Kind**: global class  
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
 
-* [Property](#Property)
-    * [new Property(instance, type)](#new_Property_new)
-    * [.explode(key)](#Property.explode) ⇒ [<code>Property</code>](#Property)
-
-<a name="new_Property_new"></a>
+* [Property](#markdown-header-property)
+    * [new Property(instance, type)](#markdown-header-new-propertyinstance-type)
+    * [.explode(key)](#markdown-header-propertyexplodekey-property) ⇒ Property
 
 ### new Property(instance, type)
 
 | Param | Type |
 | --- | --- |
-| instance | [<code>Model</code>](#Model) | 
-| type | [<code>PropertyType</code>](#PropertyType) | 
+| instance | Model | 
+| type | PropertyType | 
 
-<a name="Property.explode"></a>
-
-### Property.explode(key) ⇒ [<code>Property</code>](#Property)
+### Property.explode(key) ⇒ Property
 Create a new property for ModelPropertyType
 It helps for display comprehensible errors
 
-**Kind**: static method of [<code>Property</code>](#Property)  
+**Kind**: static method of [Property](#markdown-header-new-propertyinstance-type)  
 
 | Param | Type |
 | --- | --- |
-| key | <code>String</code> | 
+| key | String | 
 

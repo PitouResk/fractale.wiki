@@ -1,151 +1,119 @@
-<a name="module_Fractale"></a>
-
 ## Fractale
 Module endpoint
 
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
 
-* [Fractale](#module_Fractale)
-    * [.Color](#module_Fractale.Color)
-    * [.SELF](#module_Fractale.SELF)
-    * [.factory](#module_Fractale.factory)
-    * [.helpers](#module_Fractale.helpers)
-    * [.library](#module_Fractale.library)
-    * [.memory](#module_Fractale.memory)
-    * [.create()](#module_Fractale.create)
-    * [.get()](#module_Fractale.get)
-    * [.setOption()](#module_Fractale.setOption)
-    * [.getOption()](#module_Fractale.getOption)
-    * [.setModel()](#module_Fractale.setModel)
-    * [.getModel()](#module_Fractale.getModel)
-    * [.from()](#module_Fractale.from)
-    * [.validate()](#module_Fractale.validate)
-    * [.stringify()](#module_Fractale.stringify)
-
-<a name="module_Fractale.Color"></a>
+* [Fractale](#markdown-header-fractale)
+    * [.Color](#markdown-header-fractalecolor)
+    * [.SELF](#markdown-header-fractaleself)
+    * [.factory](#markdown-header-fractalefactory)
+    * [.helpers](#markdown-header-fractalehelpers)
+    * [.library](#markdown-header-fractalelibrary)
+    * [.memory](#markdown-header-fractalememory)
+    * [.create()](#markdown-header-fractalecreate)
+    * [.get()](#markdown-header-fractaleget)
+    * [.setOption()](#markdown-header-fractalesetoption)
+    * [.getOption()](#markdown-header-fractalegetoption)
+    * [.setModel()](#markdown-header-fractalesetmodel)
+    * [.getModel()](#markdown-header-fractalegetmodel)
+    * [.from()](#markdown-header-fractalefrom)
+    * [.validate()](#markdown-header-fractalevalidate)
+    * [.stringify()](#markdown-header-fractalestringify)
 
 ### Fractale.Color
 Fractale color shortcut
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
 
 | Param | Type |
 | --- | --- |
-| Color | <code>Color</code> | 
-
-<a name="module_Fractale.SELF"></a>
+| Color | Color | 
 
 ### Fractale.SELF
 Keyword used for self-referenced model
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
 
 | Param | Type |
 | --- | --- |
-| SELF | <code>String</code> | 
-
-<a name="module_Fractale.factory"></a>
+| SELF | String | 
 
 ### Fractale.factory
 Factory that create models
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
 
 | Param | Type |
 | --- | --- |
-| factory | [<code>Factory</code>](#Factory) | 
-
-<a name="module_Fractale.helpers"></a>
+| factory | Factory | 
 
 ### Fractale.helpers
 Fractale helpers
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
-**See**: helpers  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
+**See**: helpers
 
 | Param | Type |
 | --- | --- |
-| helpers | <code>Object</code> | 
-
-<a name="module_Fractale.library"></a>
+| helpers | Object | 
 
 ### Fractale.library
 Library that register models
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
 
 | Param | Type |
 | --- | --- |
-| library | <code>Library</code> | 
-
-<a name="module_Fractale.memory"></a>
+| library | Library | 
 
 ### Fractale.memory
 Memory that register model instances
 
-**Kind**: static property of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static property of [Fractale](#markdown-header-fractale)  
 
 | Param | Type |
 | --- | --- |
-| memory | [<code>Memory</code>](#Memory) | 
-
-<a name="module_Fractale.create"></a>
+| memory | Memory | 
 
 ### Fractale.create()
 Proxy to Factory createModel method
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Factory  
-<a name="module_Fractale.get"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Factory
 ### Fractale.get()
 Proxy to Library get method
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Library  
-<a name="module_Fractale.setOption"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Library
 ### Fractale.setOption()
 Proxy to Option set method
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Option  
-<a name="module_Fractale.getOption"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Option
 ### Fractale.getOption()
 Proxy to Option get method
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Option  
-<a name="module_Fractale.setModel"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Option
 ### Fractale.setModel()
 Set the Model base class
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-<a name="module_Fractale.getModel"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
 ### Fractale.getModel()
 Set the Model base class
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Model  
-<a name="module_Fractale.from"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Model
 ### Fractale.from()
 Proxy to async model type
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-<a name="module_Fractale.validate"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
 ### Fractale.validate()
 Proxy to Factory validate method
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
-**See**: Factory  
-<a name="module_Fractale.stringify"></a>
-
+**Kind**: static method of [Fractale](#markdown-header-fractale)  
+**See**: Factory
 ### Fractale.stringify()
 Stringify a model
 
-**Kind**: static method of [<code>Fractale</code>](#module_Fractale)  
+**Kind**: static method of [Fractale](#markdown-header-fractale)  

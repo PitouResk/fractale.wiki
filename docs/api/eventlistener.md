@@ -1,14 +1,10 @@
-<a name="EventListener"></a>
-
 ## EventListener
 **Kind**: global class  
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
 
-* [EventListener](#EventListener)
-    * [new EventListener(ƒ_events)](#new_EventListener_new)
-    * [.emit(name, ...details)](#EventListener.emit)
-
-<a name="new_EventListener_new"></a>
+* [EventListener](#markdown-header-eventlistener)
+    * [new EventListener(ƒ_events)](#markdown-header-new-eventlistener_events)
+    * [.emit(name, ...details)](#markdown-header-eventlisteneremitname-details)
 
 ### new EventListener(ƒ_events)
 Enable event listener
@@ -16,18 +12,16 @@ Enable event listener
 
 | Param | Type | Description |
 | --- | --- | --- |
-| ƒ_events | <code>Object</code> | Map of events with key, the event name, and value, an array of listeners |
-
-<a name="EventListener.emit"></a>
+| ƒ_events | Object | Map of events with key, the event name, and value, an array of listeners |
 
 ### EventListener.emit(name, ...details)
 Proxy to dispatchEvent method
 
-**Kind**: static method of [<code>EventListener</code>](#EventListener)  
-**See**: EventListener#dispatchEvent  
+**Kind**: static method of [EventListener](#markdown-header-new-eventlistener_events)  
+**See**: EventListener#dispatchEvent
 
 | Param | Type | Description |
 | --- | --- | --- |
-| name | <code>String</code> | Event name |
-| ...details | <code>Object</code> | Parameter send to callback |
+| name | String | Event name |
+| ...details | Object | Parameter send to callback |
 

@@ -1,10 +1,6 @@
-<a name="LocalProvider"></a>
-
-## LocalProvider ⇐ [<code>Provider</code>](#Provider)
+## LocalProvider ⇐ Provider
 **Kind**: global class  
-**Extends**: [<code>Provider</code>](#Provider)  
-<a name="new_LocalProvider_new"></a>
-
+**Extends**: Provider  
 ### new LocalProvider()
 Provider that save entities into a LocalStorage
 

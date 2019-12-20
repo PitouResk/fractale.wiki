@@ -1,5 +1,3 @@
-<a name="Memory"></a>
-
 ## Memory
 **Kind**: global class  
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
@@ -7,40 +5,34 @@
 
 | Name | Type | Description |
 | --- | --- | --- |
-| tables | <code>Map</code> | Map of tables with key, the model, and value, the table |
-| provider | <code>function</code> \| <code>undefined</code> | The provider class to use |
+| tables | Map | Map of tables with key, the model, and value, the table |
+| provider | function ⎮ undefined | The provider class to use |
 
 
-* [Memory](#Memory)
-    * [new Memory()](#new_Memory_new)
-    * [.createTable(model)](#Memory.createTable) ⇒ [<code>Table</code>](#Table) \| <code>undefined</code>
-    * [.create(entity, item)](#Memory.create) ⇒ [<code>Promise.&lt;Model&gt;</code>](#Model) \| [<code>Model</code>](#Model) \| <code>undefined</code>
-
-<a name="new_Memory_new"></a>
+* [Memory](#markdown-header-memory)
+    * [new Memory()](#markdown-header-new-memory)
+    * [.createTable(model)](#markdown-header-memorycreatetablemodel-tableundefined) ⇒ Table ⎮ undefined
+    * [.create(entity, item)](#markdown-header-memorycreateentity-item-promisemodelmodelundefined) ⇒ Promise.<Model> ⎮ Model ⎮ undefined
 
 ### new Memory()
 Memory which manage save of an entity into stores
 
-<a name="Memory.createTable"></a>
-
-### Memory.createTable(model) ⇒ [<code>Table</code>](#Table) \| <code>undefined</code>
+### Memory.createTable(model) ⇒ Table ⎮ undefined
 Create a Table from a model
 
-**Kind**: static method of [<code>Memory</code>](#Memory)  
+**Kind**: static method of [Memory](#markdown-header-new-memory)  
 
 | Param |
 | --- |
 | model | 
 
-<a name="Memory.create"></a>
-
-### Memory.create(entity, item) ⇒ [<code>Promise.&lt;Model&gt;</code>](#Model) \| [<code>Model</code>](#Model) \| <code>undefined</code>
+### Memory.create(entity, item) ⇒ Promise.<Model> ⎮ Model ⎮ undefined
 Shortcut to create method of a table
 
-**Kind**: static method of [<code>Memory</code>](#Memory)  
+**Kind**: static method of [Memory](#markdown-header-new-memory)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| entity | [<code>Model</code>](#Model) \| <code>String</code> | The key of the table |
-| item | [<code>Model</code>](#Model) | Entity to save |
+| entity | Model ⎮ String | The key of the table |
+| item | Model | Entity to save |
 

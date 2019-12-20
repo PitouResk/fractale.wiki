@@ -1,5 +1,3 @@
-<a name="Schema"></a>
-
 ## Schema
 **Kind**: global class  
 **Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
@@ -7,32 +5,28 @@
 
 | Name | Type | Description |
 | --- | --- | --- |
-| classname | <code>String</code> | Model name |
-| keys | <code>Array.&lt;String&gt;</code> | Schema keys |
-| fields | [<code>Array.&lt;PropertyType&gt;</code>](#PropertyType) | fields for this schema |
-| values | [<code>Array.&lt;PropertyType&gt;</code>](#PropertyType) | fields for this extended schema |
-| default | <code>Object</code> | Properties default values |
+| classname | String | Model name |
+| keys | Array.<String> | Schema keys |
+| fields | Array.<PropertyType> | fields for this schema |
+| values | Array.<PropertyType> | fields for this extended schema |
+| default | Object | Properties default values |
 
 
-* [Schema](#Schema)
-    * [new Schema(model, props)](#new_Schema_new)
-    * [.evaluate(key, input, options)](#Schema.evaluate) ⇒ [<code>PropertyType</code>](#PropertyType)
-
-<a name="new_Schema_new"></a>
+* [Schema](#markdown-header-schema)
+    * [new Schema(model, props)](#markdown-header-new-schemamodel-props)
+    * [.evaluate(key, input, options)](#markdown-header-schemaevaluatekey-input-options-propertytype) ⇒ PropertyType
 
 ### new Schema(model, props)
 
 | Param | Type | Description |
 | --- | --- | --- |
-| model | [<code>Model</code>](#Model) | Model attached to this schema |
-| props | <code>Object</code> | Schema object |
+| model | Model | Model attached to this schema |
+| props | Object | Schema object |
 
-<a name="Schema.evaluate"></a>
-
-### Schema.evaluate(key, input, options) ⇒ [<code>PropertyType</code>](#PropertyType)
+### Schema.evaluate(key, input, options) ⇒ PropertyType
 Evaluate what kind of property the input is
 
-**Kind**: static method of [<code>Schema</code>](#Schema)  
+**Kind**: static method of [Schema](#markdown-header-new-schemamodel-props)  
 **Throws**:
 
 - SchemaError
@@ -40,7 +34,7 @@ Evaluate what kind of property the input is
 
 | Param | Type |
 | --- | --- |
-| key | <code>String</code> | 
-| input | <code>\*</code> | 
-| options | <code>Object</code> | 
+| key | String | 
+| input | * | 
+| options | Object | 
 

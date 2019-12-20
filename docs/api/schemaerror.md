@@ -1,10 +1,6 @@
-<a name="SchemaError"></a>
-
-## SchemaError ⇐ <code>Error</code>
+## SchemaError ⇐ Error
 **Kind**: global class  
-**Extends**: <code>Error</code>  
-<a name="new_SchemaError_new"></a>
-
+**Extends**: Error  
 ### new SchemaError()
 Specific error for incorrect schema
 

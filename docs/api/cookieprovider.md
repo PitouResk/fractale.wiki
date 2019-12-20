@@ -1,10 +1,6 @@
-<a name="CookieProvider"></a>
-
-## CookieProvider ⇐ [<code>Provider</code>](#Provider)
+## CookieProvider ⇐ Provider
 **Kind**: global class  
-**Extends**: [<code>Provider</code>](#Provider)  
-<a name="new_CookieProvider_new"></a>
-
+**Extends**: Provider  
 ### new CookieProvider()
 Provider that save entities into cookie
 

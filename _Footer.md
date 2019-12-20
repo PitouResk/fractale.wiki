@@ -1,7 +1,27 @@
 <article style="text-align:center;">
-    <span style="border-right: 1px solid black;">[![GitHub](https://github.githubassets.com/favicon.ico)](https://github.com/JochLAin/fractale/ "Github")</span>
-    <span style="border-right: 1px solid black;">[![NPM](https://static.npmjs.com/b0f1a8318363185cc2ea6a40ac23eeb2.png)](https://www.npmjs.com/package/fractale "NPM")</span>
-    <span style="border-right: 1px solid black;">[![Documentation](https://static.gitbook.com/images/b1c4c86ca817a71628d2debe73be9a64.ico)](https://blobbi.gitbook.io/fractale/ "Documentation")</span>
-    <span style="border-right: 1px solid black;">[![Wiki](https://github.githubassets.com/favicon.ico)](https://github.com/JochLAin/fractale/wiki "Wiki")</span>
-    <span>[![Issues](https://github.githubassets.com/favicon.ico)](https://github.com/JochLAin/fractale/issues "Issues")</span>
+    <span style="border-right: 1px solid black;">
+        <a href="https://github.com/JochLAin/fractale/" title="Github">
+            <img src="https://github.com/JochLAin/fractale/wiki/images/github.png" alt="GitHub" width="30" height="30">
+        </a>
+    </span>
+    <span style="border-right: 1px solid black;">
+        <a href="https://www.npmjs.com/package/fractale" title="NPM">
+            <img src="https://github.com/JochLAin/fractale/wiki/images/npm.png" alt="NPM" width="50" height="30">
+        </a>
+    </span>
+    <span style="border-right: 1px solid black;">
+        <a href="https://blobbi.gitbook.io/fractale/" title="Documentation">
+            <img src="https://github.com/JochLAin/fractale/wiki/images/gitbook.png" alt="Documentation" width="30" height="30">
+        </a>
+    </span>
+    <span style="border-right: 1px solid black;">
+        <a href="https://github.com/JochLAin/fractale/wiki" title="Wiki">
+            <img src="https://github.com/JochLAin/fractale/wiki/images/github.png" alt="Wiki" width="30" height="30">
+        </a>
+    </span>
+    <span>
+        <a href="https://github.com/JochLAin/fractale/issues" title="Issues">
+            <img src="https://github.com/JochLAin/fractale/wiki/images/github.png" alt="Issues" width="30" height="30">
+        </a>
+    </span>
 </article>

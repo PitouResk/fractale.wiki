@@ -26,11 +26,11 @@ resolve(instance_2);
 
 ```json
 {
-    "uuid": "3b2d0b74-da14-44c1-8d9d-74f488d94000",
+    "uuid": "3d70b53d-a4ef-4163-97fa-d6390e2d974c",
     "self": {
-        "uuid": "ff795e69-2a52-4f82-8c31-6cdfaaf04fe4",
+        "uuid": "ded97b50-dba5-4728-af5b-e4d790678920",
         "self": {
-            "uuid": "cb08615a-301d-427d-ac88-469ce24d922c",
+            "uuid": "e7267bee-5f82-4a48-ae6d-dd71d60f060b",
             "value": "foo"
         },
         "value": "bar"

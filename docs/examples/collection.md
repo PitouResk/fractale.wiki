@@ -49,14 +49,14 @@ resolve(category);
 
 ```json
 {
-    "uuid": "4f88fa08-fac4-4f92-8dc2-1a25acafd9cc",
+    "uuid": "4a209359-a80e-4d02-bdcf-bf857b8a070a",
     "items": [
         {
-            "uuid": "6d7b5f7b-7299-45db-814b-9873beda4709",
+            "uuid": "981cb519-67ef-46b3-a0e8-1d32f6a6c722",
             "value": "bar"
         },
         {
-            "uuid": "a46a8002-c5b6-4dca-9d76-71ee7c4be078",
+            "uuid": "43aee274-0070-4a01-bfd5-95ee5d944baf",
             "value": "world"
         }
     ]

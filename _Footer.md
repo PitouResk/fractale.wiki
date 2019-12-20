@@ -4,12 +4,12 @@
 </a>
 |
 <a href="https://www.npmjs.com/package/fractale" title="NPM" style="text-decoration: none;">
-    <img src="https://github.com/JochLAin/fractale/wiki/images/npm.png" alt="NPM" height="15" />
+    <img src="https://github.com/JochLAin/fractale/wiki/images/npm.png" alt="NPM" height="20" />
     NPM
 </a>
 |
 <a href="https://blobbi.gitbook.io/fractale/" title="Documentation" style="text-decoration: none;">
-    <img src="https://github.com/JochLAin/fractale/wiki/images/gitbook.png" alt="Documentation" height="15" />
+    <img src="https://github.com/JochLAin/fractale/wiki/images/gitbook.png" alt="Documentation" height="20" />
     Documentation
 </a>
 |

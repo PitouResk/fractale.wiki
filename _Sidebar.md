@@ -1,6 +1,6 @@
 # Summary
 
-* [Introduction](https://github.com/JochLAin/fractale/wiki/undefined)
+* [Introduction](https://github.com/JochLAin/fractale/wiki/)
 * [Philosophy](https://github.com/JochLAin/fractale/wiki/philosophy)
 * [Usage](https://github.com/JochLAin/fractale/wiki/usage)
 * [Options](https://github.com/JochLAin/fractale/wiki/options)

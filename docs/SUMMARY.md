@@ -6,10 +6,6 @@
 ## API Documentation
 
 * [Fractale](api/fractale)
-* [SchemaError](api/schemaerror)
-* [ValidatorError](api/validatorerror)
-* [IncorrectValidatorTypeError](api/incorrectvalidatortypeerror)
-* [IncorrectTypeError](api/incorrecttypeerror)
 * [Factory](api/factory)
 * [Library](api/library)
 * [Schema](api/schema)
@@ -27,6 +23,10 @@
 * [Bridge](api/bridge)
 * [MongooseBridge](api/mongoosebridge)
 * [PropTypesBridge](api/proptypesbridge)
+* [IncorrectValidatorTypeError](api/incorrectvalidatortypeerror)
+* [IncorrectTypeError](api/incorrecttypeerror)
+* [SchemaError](api/schemaerror)
+* [ValidatorError](api/validatorerror)
 
 
 ## Examples

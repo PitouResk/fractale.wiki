@@ -1,6 +1,6 @@
 # Summary
 
-* [Introduction]()
+
 * [Philosophy](philosophy)
 
 ## API Documentation

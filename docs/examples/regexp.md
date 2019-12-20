@@ -25,7 +25,7 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "471ef422-dab1-4bfc-84c5-e2f5b6d01b8a",
+    "uuid": "94e5e631-18d1-43da-a37e-8f4eacb6da8c",
     "item_1": "Foo",
     "item_2": "Bar"
 }

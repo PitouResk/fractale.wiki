@@ -35,15 +35,15 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "efeb8352-d884-4b7d-a03d-f2b7bc418b7e",
+    "uuid": "c647986d-4e64-4357-a80c-de2023983d5d",
     "value": "Hello",
     "children": [
         {
-            "uuid": "95687495-c77e-4324-88cd-268dcea07699",
+            "uuid": "40383f6f-7cbf-460e-b9a0-e8929d717724",
             "value": "world"
         },
         {
-            "uuid": "5895c645-1302-4d83-bd74-685eed0eb619",
+            "uuid": "2f3f51b9-6213-486d-bae5-74f02e032405",
             "value": "you"
         }
     ]

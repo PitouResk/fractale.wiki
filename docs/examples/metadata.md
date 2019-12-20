@@ -46,12 +46,12 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "26bb52a0-0b35-4a33-b6f2-bb909a169ccb",
+    "uuid": "bd4b9166-a963-4480-a10a-c2efbab4b232",
     "metadata": {
-        "uuid": "4a34844b-96a5-4a29-990e-1d167934d45e",
+        "uuid": "9d1c3a8f-7209-4120-be32-306973a645f6",
         "key": "assign",
         "data": {
-            "uuid": "deae294a-1040-4f8d-a826-8a7ee1bcefc3",
+            "uuid": "bf9b2751-71e9-4dbd-8610-de96dfe41d1f",
             "key": "after",
             "value": 13
         }

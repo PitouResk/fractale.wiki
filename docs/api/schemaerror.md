@@ -1,6 +1,9 @@
-## SchemaError ⇐ Error
-**Kind**: global class  
-**Extends**: Error  
-### new SchemaError()
+
+## Class: SchemaError
+
 Specific error for incorrect schema
+
+---
+
+### Constructor
 

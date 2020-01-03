@@ -9,9 +9,15 @@
 * [Bridge](bridge.md)
 * [Performance](performance.md)
 
-## API Documentation
+## Module
 
 * [Fractale](api/fractale.md)
+
+
+## Class
+
+* [EventListener](api/eventlistener.md)
+* [Model](api/model.md)
 * [Factory](api/factory.md)
 * [Library](api/library.md)
 * [Schema](api/schema.md)

@@ -9,9 +9,14 @@
 * [Bridge](https://github.com/JochLAin/fractale/wiki/bridge)
 * [Performance](https://github.com/JochLAin/fractale/wiki/performance)
 
-## API Documentation
+## Module
 
 * [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
+
+## Class
+
+* [EventListener](https://github.com/JochLAin/fractale/wiki/eventlistener)
+* [Model](https://github.com/JochLAin/fractale/wiki/model)
 * [Factory](https://github.com/JochLAin/fractale/wiki/factory)
 * [Library](https://github.com/JochLAin/fractale/wiki/library)
 * [Schema](https://github.com/JochLAin/fractale/wiki/schema)

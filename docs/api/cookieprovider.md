@@ -1,6 +1,9 @@
-## CookieProvider ⇐ Provider
-**Kind**: global class  
-**Extends**: Provider  
-### new CookieProvider()
+
+## Class: CookieProvider
+
 Provider that save entities into cookie
+
+---
+
+### Constructor
 

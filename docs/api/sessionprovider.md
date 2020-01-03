@@ -1,6 +1,9 @@
-## SessionProvider ⇐ Provider
-**Kind**: global class  
-**Extends**: Provider  
-### new SessionProvider()
+
+## Class: SessionProvider
+
 Provider that save entities into SessionStorage
+
+---
+
+### Constructor
 

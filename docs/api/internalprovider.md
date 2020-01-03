@@ -1,6 +1,9 @@
-## InternalProvider ⇐ Provider
-**Kind**: global class  
-**Extends**: Provider  
-### new InternalProvider()
+
+## Class: InternalProvider
+
 Provider that save entities into a Map
+
+---
+
+### Constructor
 

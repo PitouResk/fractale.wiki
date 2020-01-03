@@ -9,20 +9,15 @@
 * [Bridge](https://github.com/JochLAin/fractale/wiki/bridge)
 * [Performance](https://github.com/JochLAin/fractale/wiki/performance)
 
-## Module
+## API Documentation
 
 * [Fractale](https://github.com/JochLAin/fractale/wiki/fractale)
-
-## Class
-
-* [EventListener](https://github.com/JochLAin/fractale/wiki/eventlistener)
-* [Model](https://github.com/JochLAin/fractale/wiki/model)
 * [Factory](https://github.com/JochLAin/fractale/wiki/factory)
 * [Library](https://github.com/JochLAin/fractale/wiki/library)
 * [Schema](https://github.com/JochLAin/fractale/wiki/schema)
 * [Property](https://github.com/JochLAin/fractale/wiki/property)
-* [PropertyType](https://github.com/JochLAin/fractale/wiki/propertytype)
-* [ArrayPropertyType](https://github.com/JochLAin/fractale/wiki/arraypropertytype)
+* [ƒ_type](https://github.com/JochLAin/fractale/wiki/ƒ_type)
+* [ƒ_array](https://github.com/JochLAin/fractale/wiki/ƒ_array)
 * [Memory](https://github.com/JochLAin/fractale/wiki/memory)
 * [Table](https://github.com/JochLAin/fractale/wiki/table)
 * [Provider](https://github.com/JochLAin/fractale/wiki/provider)

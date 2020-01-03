@@ -2,7 +2,7 @@
 
 ```javascript
 const Global_Options = Fractale.create("Global_Options", {
-    transformed: Number
+    transformed: Fractale.with(Number, {})
 });
 ```
 
@@ -28,7 +28,7 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "fe2147a9-f3ad-4989-8108-042e70bc1e58",
+    "uuid": "2ebc2ed8-f06d-44fd-8b2e-573ec8c12b1d",
     "transformed": 0.1
 }
 ```

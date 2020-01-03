@@ -3,17 +3,17 @@
 ```javascript
 const Simple = Fractale.create("Simple", {
     mixed: undefined,
-    boolean: Boolean,
-    number: Number,
-    bigint: BigInt,
-    string: String,
-    color: Color,
-    date: Date,
-    regexp: RegExp,
+    boolean: Fractale.with(Boolean, {"default":false}),
+    number: Fractale.with(Number, {"default":31}),
+    bigint: Fractale.with(BigInt, {"default":31n}),
+    string: Fractale.with(String, {"default":"Lorem ipsum"}),
+    color: Fractale.with(Color, {"default":"#AA0000"}),
+    date: Fractale.with(Date, {"default":"2000-01-01"}),
+    regexp: Fractale.with(RegExp, {"default":"/toto/g"}),
     buffer: ArrayBuffer,
     int8: Int8Array,
     uint8: Uint8Array,
-    "uint8_clamped": Uint8ClampedArray,
+    uint8_clamped: Uint8ClampedArray,
     int16: Int16Array,
     uint16: Uint16Array,
     int32: Int32Array,
@@ -88,7 +88,7 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "6805805a-e367-46cd-900d-c5999fe3b6bc",
+    "uuid": "9339677c-dd5c-478d-bccd-a553829450f2",
     "mixed": -1,
     "boolean": true,
     "number": 42,

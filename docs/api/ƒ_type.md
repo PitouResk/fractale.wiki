@@ -1,9 +1,16 @@
-
-## Class: ƒ_type
-
+## ƒ_type
+**Kind**: global class  
+**Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
+### new ƒ_type(schema, key, generator, input, options)
 Define property on an instance of Model
 
----
 
-### Constructor
+| Param | Type |
+| --- | --- |
+| schema | Schema | 
+| key | String | 
+| generator | * | 
+| input | * | 
+| options | Object | 
+| options.validator | Object | 
 

@@ -2,13 +2,7 @@
 
 ```javascript
 const Metadata = Fractale.create("Metadata", {
-    metadata: {
-        key: String,
-        data: {
-            key: String,
-            value: undefined
-        }
-    }
+    metadata: "Fractale.with({\"key\":\"String\",\"data\":\"Fractale.with({\\\"key\\\":\\\"String\\\",\\\"value\\\":\\\"undefined\\\"}, {\\\"default\\\":{}})\"}, {\"default\":{\"data\":{}}})"
 });
 ```
 
@@ -46,12 +40,12 @@ resolve(instance);
 
 ```json
 {
-    "uuid": "748128e3-39f0-4fef-96d1-134493e79ef2",
+    "uuid": "8c6c9212-bea3-4285-a6eb-b249167b368a",
     "metadata": {
-        "uuid": "dff9244c-3608-45ec-bd56-82c9c2571979",
+        "uuid": "d28096e6-1e19-48a7-a76e-f7b06163500e",
         "key": "assign",
         "data": {
-            "uuid": "a0415797-f5be-4308-af8e-2be7de3d3c37",
+            "uuid": "5f044346-f419-40e6-93d3-83f108e81e44",
             "key": "after",
             "value": 13
         }

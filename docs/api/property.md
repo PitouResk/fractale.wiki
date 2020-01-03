@@ -1,9 +1,10 @@
+## Property
+**Kind**: global class  
+**Author**: Jocelyn Faihy <jocelyn@faihy.fr>  
+### new Property(instance, type)
 
-## Class: Property
-
-undefined
-
----
-
-### Constructor
+| Param | Type |
+| --- | --- |
+| instance | Model | 
+| type | PropertyType | 
 

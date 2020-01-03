@@ -9,21 +9,15 @@
 * [Bridge](bridge.md)
 * [Performance](performance.md)
 
-## Module
+## API Documentation
 
 * [Fractale](api/fractale.md)
-
-
-## Class
-
-* [EventListener](api/eventlistener.md)
-* [Model](api/model.md)
 * [Factory](api/factory.md)
 * [Library](api/library.md)
 * [Schema](api/schema.md)
 * [Property](api/property.md)
-* [PropertyType](api/propertytype.md)
-* [ArrayPropertyType](api/arraypropertytype.md)
+* [ƒ_type](api/ƒ_type.md)
+* [ƒ_array](api/ƒ_array.md)
 * [Memory](api/memory.md)
 * [Table](api/table.md)
 * [Provider](api/provider.md)

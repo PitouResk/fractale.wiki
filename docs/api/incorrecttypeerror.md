@@ -1,11 +1,20 @@
-## IncorrectTypeError ⇐ Error
-**Kind**: global class  
-**Extends**: Error  
-### new IncorrectTypeError(type, expected, received)
 
-| Param | Type | Description |
+## Class: IncorrectTypeError
+
+
+### Constructor
+
+new IncorrectTypeError(type, expected, received)
+
+| Parameter | Type | Description |
 | --- | --- | --- |
 | type | PropertyType | Type which throw error |
 | expected | String | The expected type |
 | received | * | The received value |
+
+### Members
+
+| Name | Type | Description |
+| --- | --- | --- |
+
 
